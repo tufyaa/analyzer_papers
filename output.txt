@@ -1,0 +1,40 @@
+Correlation Diagnostics (realised correlations):
+
+  Dimension of γₜ vector: 6
+  mean of γₜ:  1.9049, variance:  15.9462
+  skewness: -0.7953, kurtosis:  1.8635
+  Jarque–Bera:  477.69 (p= 0.000)
+  Ljung–Box (10 lags):  461.28 (p= 0.000)
+
+Correlation Diagnostics (realised correlations):
+
+  Dimension of γₜ vector: 6
+  mean of γₜ:  1.9049, variance:  15.9462
+  skewness: -0.7953, kurtosis:  1.8635
+  Jarque–Bera:  477.69 (p= 0.000)
+  Ljung–Box (10 lags):  461.28 (p= 0.000)
+
+===== End of Report =====
+Correlation Diagnostics (realised correlations):
+
+  Dimension of γₜ vector: 6
+  mean of γₜ:  1.9049, variance:  15.9462
+  skewness: -0.7953, kurtosis:  1.8635
+Correlation Diagnostics (realised correlations):
+
+  Dimension of γₜ vector: 6
+  mean of γₜ:  1.9049, variance:  15.9462
+  skewness: -0.7953, kurtosis:  1.8635
+Correlation Diagnostics (realised correlations):
+
+  Dimension of γₜ vector: 6
+Correlation Diagnostics (realised correlations):
+Correlation Diagnostics (realised correlations):
+
+  Dimension of γₜ vector: 6
+  mean of γₜ:  1.9049, variance:  15.9462
+  skewness: -0.7953, kurtosis:  1.8635
+  Jarque–Bera:  477.69 (p= 0.000)
+  Ljung–Box (10 lags):  461.28 (p= 0.000)
+
+===== End of Report =====
